@@ -6,4 +6,4 @@
 
 [Bridge](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/wiki/BRIDGE)
 
-[Memento]()
+[Memento](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/wiki/MEMENTO)
