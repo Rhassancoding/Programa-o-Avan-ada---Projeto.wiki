@@ -2,7 +2,7 @@
 
 * Utilização dos Padrões no Projeto:
 
-[Builder]()
+[Builder](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/wiki/BUILDER)
 
 [Bridge]()
 
