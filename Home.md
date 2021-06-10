@@ -4,6 +4,6 @@
 
 [Builder](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/wiki/BUILDER)
 
-[Bridge]()
+[Bridge](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/wiki/BRIDGE)
 
 [Memento]()
