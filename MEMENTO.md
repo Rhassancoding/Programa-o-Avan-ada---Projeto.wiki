@@ -7,3 +7,7 @@
 
 ***
                                          Utilidade no GAMEQUIZ:Modificar Objetos ser necessidade de exibir o código
+
+
+
+Refências:`https://refactoring.guru/pt-br/design-patterns/memento`
