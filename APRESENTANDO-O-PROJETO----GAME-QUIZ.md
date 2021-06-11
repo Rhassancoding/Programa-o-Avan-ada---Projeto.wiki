@@ -1,16 +1,17 @@
 
 
-### O Intuito da criação deste repositório, é apresentar de maneira mais clara sobre a documentação do trabalho referente a disciplina de Programação Avançada.
+### O Intuito da criação deste repositório, é exibir sobre a documentação de um Game como forma de Trabalho referente a disciplina de Programação Avançada.
 
-### É bem simples ( o projeto também). A aplicação se trata de um Game Quiz com 3 tipos de tema para a escolha do jogador: Tecnologia, Games e Filmes.
+### A Aplicação se trata de um GameQuiz com 3 tipos de Temas para a escolha do Jogador sendo os Temas : "Tecnologia, Games e Filmes" no qual apenas uma escolha deve ser feita!!!.
 
-Além de utilizar de níveis de dificuldade: **Fácil,** **Médio** e **Difícil**, onde o jogador poderá escolher antes do inicio de cada rodada de perguntas.
+Logo Depois o mesmo escolherá um dos níveis de dificuldades que serão Apresentados no Game: **Fácil,** **Médio** e **Difícil**
 
-### O Quiz tem um simples e direto objetivo: Responder o maior numero de questões corretamente possível!  Onde ao final de cada rodada, um resultado referente a pontuação do jogador será exibido na tela.
+### O Quiz tem como objetivo: O Jogador deverá responder o maior numero de questões corretamente!
+  Onde ao final dos 3 niveis será apresentado como resultado a pontuação do mesmo com Relação aos `ACERTOS`
 
 ***
 
-# O Game conta com as seguintes funcões: 
+# O Game Terá as seguintes Funcões: 
  `Escolher seu Apelido/user`
 
  `Gênero`
@@ -28,7 +29,7 @@ Além de utilizar de níveis de dificuldade: **Fácil,** **Médio** e **Difícil
 ***
 
 
-# Para a criação do game, utilizamos de três tipos de padrões:
+# Para a criação do Gamequiz,utilizamos Três tipos de padrões Diferentes:
 
  >Builder: Que é um padrão de projeto CRIACIONAL que permite a você construir objetos complexos passo a passo. O padrão permite que você produza diferentes tipos e representações de um objeto usando o mesmo código de construção.
 
@@ -36,4 +37,4 @@ Além de utilizar de níveis de dificuldade: **Fácil,** **Médio** e **Difícil
 
  >Memento: Que é um padrão de projeto comportamental que permite que você salve e restaure o estado anterior de um objeto sem revelar os detalhes de sua implementação.
 
-``` Cada padrão será explicado detalhadamente com a sua função no Projeto, todos em suas respectivas páginas disponível aqui na WIKI.```
+```       Cada padrão será explicado detalhadamente com a sua função no Projeto, todos em suas respectivas páginas disponível aqui na WIKI.```
