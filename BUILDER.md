@@ -60,8 +60,8 @@
 
 
 
-   OBS:Na qual a Classe Client sendo está a main vai implementar os metodos assim criados na interface Jogador
-       Assim referenvias podem ser passadas!!!
+   OBS:Na qual a Classe Client sendo está a main irá implementar os métodos assim criados na interface Jogador
+       Assim referências podem ser passadas!!!
 
 
 
