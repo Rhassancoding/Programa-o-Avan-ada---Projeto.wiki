@@ -6,4 +6,4 @@ A classe Perguntas se divide (ou adiciona) mais duas, como apresentado no diagra
 
 Níveis onde, obviamente, é responsável por apresentar ao jogador a dificuldade em que ele pretende iniciar o Game= Fácil
 
-Já a classe temas, gera 3 tipos de opção
+
