@@ -1,7 +1,7 @@
 
 
 ***Código Referente ao Padrão:***
-### Interface Jogador
+### Interface Jogador:
 >package com.mycompany.gamequiz.x;
 
 >public interface Jogador {
@@ -14,41 +14,38 @@
   
 
 ***
-### Classe Client
-
->package com.mycompany.gamequiz.x;
+### Classe GameQuiz:
 
 >import java.util.Scanner;
 
->public class Client implements  Jogador{
- 
->        @Override
+>public class GameQuiz implements Jogador {
 
->    public void Apelido() {
+>@Override
 
->            System.out.println("\nEntre com um Apelido:\n");
+>public void Apelido() {
 
->            Scanner in = new Scanner(System.in);
+>System.out.println("\nEntre com um Apelido:\n");
 
->            String apelido;
+>Scanner in = new Scanner(System.in);
 
->          apelido =in.next();
+>String Apelido;
 
->   }
+>Apelido = in.next();
+>}
 
->    @Override
+>@Override
 
->    public void Genero() {
+>public void Idade() {
 
->            System.out.println("\nEntre com um Genero:\n");
+>System.out.println("\nDigite sua Idade:\n");
 
->            Scanner in = new Scanner(System.in);
+>Scanner in = new Scanner(System.in);
 
->            String genero;
+>int Idade;
 
->           genero =in.next();
+>Idade = in.nextInt();
+>}
 
->    }
 
 
 
@@ -60,8 +57,7 @@
 
 
 
-   Sobre:Na qual a Classe Client sendo está a main irá implementar os métodos assim criados na interface Jogador
-       Assim referências podem ser passadas!!!
-
+   Sobre a implementação do Padrão:A Classe GameQuiz sendo está a main irá implementar os métodos assim criados na interface Jogador
+   Assim referencias e comandos podem ser iniciados com esses métodos impleementados na Classe GameQuiz.
 
 
