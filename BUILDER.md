@@ -57,6 +57,6 @@
 
 
 ## Sobre: a implementação do Padrão: A Classe GameQuiz sendo está a main irá implementar os métodos assim criados na interface Jogador
-## Assim referencias e comandos podem ser iniciados com esses métodos impleementados na Classe GameQuiz.
+## Assim referências e comandos podem ser iniciados com esses métodos implementados na Classe GameQuiz.
 
 
