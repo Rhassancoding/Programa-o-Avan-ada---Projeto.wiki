@@ -4,6 +4,24 @@ Diagrama de Classes:
 
 A classe Perguntas se divide (ou adiciona) mais duas, como apresentado no diagrama: Níveis e Temas.
 
-Níveis onde, obviamente, é responsável por apresentar ao jogador a dificuldade em que ele pretende iniciar o Game= Fácil
+Níveis onde, obviamente, é responsável por apresentar ao jogador a dificuldade em que ele pretende iniciar o Game = Fácil, médio e Difícil.
+
+Já a classe Temas, nada mais é do que utilizada para gerar ao jogador as escolha do tem preferido.
+
+* Métodos
+
+Em uma utilização mais manual, utilizamos métodos repetitivos para relacionar "Níveis" com "Temas" dentro da classe Perguntas.
+
+Exemplos: 
+
+* PerguntaseasyTI ; PerguntaseasyGames ; PerguntaseasyFilmes.
+          
+* PerguntashardTI; PerguntashardGames  ; PerguntasHardHilmes
+
+
+Demonstração no Game:
+
+           
+
 
 
