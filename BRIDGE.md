@@ -6,6 +6,9 @@ Primeiro, em relação a interface e classe "Jogador", nela é atribuída "Apeli
 
 Demonstração no Game com interação do Usuário:
 
+![](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/blob/Principal/imagem_2021-06-16_173138.png)
+
+* Código:
 
 
 A classe Perguntas se divide (ou adiciona) mais duas, como apresentado no diagrama: Níveis e Temas.
