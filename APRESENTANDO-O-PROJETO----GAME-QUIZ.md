@@ -1,20 +1,15 @@
+# Descrição 
+
+ Olá, tudo bem?
+O nosso Game Quiz foi um projeto criado no intuito de divertir e desafiar o jogador a testar seus conhecimentos e capacidades no mundo Geek!
+Com níveis de dificuldade que variam com a opção que o jogador deseja, o Game conta com perguntas referentes a cultura pop e a tecnologia, com o objetivo final de acertar o maior número de questões possível!
 
 
-### O Intuito da criação deste repositório, é exibir sobre a documentação de um Game como forma de Trabalho referente a disciplina de Programação Avançada.
+# O Game contém algumas funcões: 
 
-### A Aplicação se trata de um GameQuiz com 3 tipos de Temas para a escolha do Jogador sendo os Temas : "Tecnologia, Games e Filmes" no qual apenas uma escolha deve ser feita!!!.
-
-Logo Depois o mesmo escolherá um dos níveis de dificuldades que serão Apresentados no Game: **Fácil,** **Médio** e **Difícil**
-
-### O Quiz tem como objetivo: O Jogador deverá responder o maior numero de questões corretamente!
-  Onde ao final dos 3 niveis será apresentado como resultado a pontuação do mesmo com Relação aos `ACERTOS`
-
-***
-
-# O Game Terá as seguintes Funcões: 
  `Escolher seu Apelido/user`
 
- `Gênero`
+ `idade`
 
  `Escolha do tema`
 
@@ -29,7 +24,7 @@ Logo Depois o mesmo escolherá um dos níveis de dificuldades que serão Apresen
 ***
 
 
-# Para a criação do Gamequiz,utilizamos Três tipos de padrões Diferentes:
+# Para a criação deste Projeto em Java, utilizamos os seguintes padrões:
 
  >Builder: Que é um padrão de projeto CRIACIONAL que permite a você construir objetos complexos passo a passo. O padrão permite que você produza diferentes tipos e representações de um objeto usando o mesmo código de construção.
 
