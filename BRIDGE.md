@@ -2,7 +2,7 @@ Diagrama de Classes:
 
 ![](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/blob/Principal/imagem_2021-06-16_162130.png)
 
-Primeiro, em relação a interface e classe "Jogador", nela é atribuída "Apelido e "Idade", onde a iniciar o GameQuiz, será apresentado ao Jogador uma tela para preencher com seus respectivos dados. 
+Primeiro, em relação a interface "Jogador", nela é atribuída "Apelido e "Idade", onde ao iniciar o GameQuiz, será apresentado ao Jogador uma tela para preencher com seus respectivos dados. 
 
 Demonstração no Game com interação do Usuário:
 
@@ -37,10 +37,10 @@ Demonstração no Game com a interação do método:
 
 ![](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/blob/Principal/imagem_2021-06-16_171507.png)
 
-Com o programa executado, o método vai permitir que o jogador escolha o nível e tema, digitando o número correspondente para poder iniciar o questionário de perguntas.
 
+* Código Responsável:
 
-O retorno deste método é armazenado na Classe "Estrutura", mas que posteriormente vai ser estendida pela principal: Perguntas
+![](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/blob/Principal/imagem_2021-06-16_180511.png)
 
 
 
