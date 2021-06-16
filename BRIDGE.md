@@ -1,6 +1,6 @@
 Diagrama de Classes:
 
-![]()
+![](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/blob/Principal/imagem_2021-06-16_181338.png)
 
 Primeiro, em relação a interface "Jogador", nela é atribuída "Apelido e "Idade", onde ao iniciar o GameQuiz, será apresentado ao Jogador uma tela para preencher com seus respectivos dados. 
 
