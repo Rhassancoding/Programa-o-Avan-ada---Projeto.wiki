@@ -5,7 +5,7 @@ O nosso Game Quiz foi um projeto criado no intuito de divertir e desafiar o joga
 Com níveis de dificuldade que variam com a opção que o jogador deseja, o Game conta com perguntas referentes a cultura pop e a tecnologia, com o objetivo final de acertar o maior número de questões possível!
 
 
-* O Game contém algumas funcões: 
+ O Game contém algumas funções: 
 
  * Escolher seu Apelido/user
 
