@@ -30,6 +30,4 @@ Com níveis de dificuldade que variam com a opção que o jogador deseja, o Game
 
  >Bridge: Que é um padrão de projeto ESTRUTURAL que permite que você divida uma classe grande ou um conjunto de classes intimamente ligadas em duas hierarquias separadas—abstração e implementação—que podem ser desenvolvidas independentemente umas das outras.
 
- >Memento: Que é um padrão de projeto comportamental que permite que você salve e restaure o estado anterior de um objeto sem revelar os detalhes de sua implementação.
-
 ```       Cada padrão será explicado detalhadamente com a sua função no Projeto, todos em suas respectivas páginas disponível aqui na WIKI.```
