@@ -41,4 +41,4 @@ Com níveis de dificuldade que variam com a opção que o jogador deseja, o Game
 
 [Bridge](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/wiki/BRIDGE)
 
-
+[Mediator](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/wiki/Mediator)
