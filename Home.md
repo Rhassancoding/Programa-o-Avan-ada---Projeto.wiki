@@ -4,7 +4,7 @@
 
 
 
-[Builder](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/wiki/BUILDER)
+[Builder](https://github.com/Rhassancoding/Programa-o-Avan-ada---Projeto/wiki/construtor)
 
 
 
