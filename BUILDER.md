@@ -6,7 +6,7 @@
 
 >public interface Jogador {
 
->    public void Apelido();
+>    public void Idade();
 
 >    public void Genero();
    
